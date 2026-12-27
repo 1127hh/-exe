@@ -1,0 +1,37 @@
+ZMGJ APK live probe evidence — generated 2026-12-28 04:57:50 +08:00
+
+[1] https://wsa5xl1.csxwsp.com/api/v1/token -> code=200, token=232deb16...
+    request headers used: {"versionCode": "111", "version": "1.1.1", "app_version": "1.1.1", "app_build": "111", "device": "android", "timestamp": "1798405072500787", "merid": "1056", "identifier": "com.sxhdghe.dxhgdlg", "customerUID": "", "token": "+Q/7ZSKLRdk58+qDmrhOFkWH...", "mobileModel": "Android SDK built for x86", "deviceVersion": "Android 14", "line": "line1", "Site-Code": "", "Authorization": "", "User-Agent": "okhttp/3.14.9"}
+
+[2] GET /api/v1/lottery/sale/issue?gameId=139&gameRoomId=51027595972&count=10&isFirst=1
+    -> code=401 msg=登录已经过期，请重新登录!
+
+[2] GET /api/v1/lottery/history/draw?gameId=139&pageSize=10&pageNum=1&gameRoomId=51027595972
+    -> code=401 msg=登录已经过期，请重新登录!
+
+[2] GET /api/v1/lottery/index?gameId=139&gameRoomId=51027595972
+    -> code=401 msg=登录已经过期，请重新登录!
+
+[2] GET /api/v1/lottery/getNumberSource?issue=3523888
+    -> code=401 msg=登录已经过期，请重新登录!
+
+[2] GET /api/v1/game/list?type=0
+    -> code=200, groups=7
+    gameId=139 title=加拿大28 lotteryId=32 type=1 status_name=销售中
+      room gameRoomId=16 gameRoomId(alt)=16 name=加拿大28-1.8 roomId=51027595972
+      room gameRoomId=17 gameRoomId(alt)=17 name=加拿大28-1.88 roomId=51027628241
+      room gameRoomId=19 gameRoomId(alt)=19 name=加拿大28-2.0 roomId=51027579125
+      room gameRoomId=41 gameRoomId(alt)=41 name=加拿大28-2.0/4.2/5.0 roomId=51027514008
+      room gameRoomId=18 gameRoomId(alt)=18 name=加拿大28-2.8 roomId=51027595954
+      room gameRoomId=20 gameRoomId(alt)=20 name=加拿大28-3.2 roomId=51027628110
+
+[3] pc28.help public mirror (BCLC Keno raw + derived):
+    GET https://pc28.help/api/keno.json?nbr=3 -> countdown=02:06, records=3
+      {"nbr": "3523890", "date": "2026-12-28", "time": "04:56:30", "nbrs": "1,7,11,12,19,29,30,34,35,36,40,43,45,48,52,59,65,68,73,77", "bonus": ""}
+      {"nbr": "3523889", "date": "2026-12-28", "time": "04:53:00", "nbrs": "4,7,10,13,14,15,24,25,28,29,33,34,36,39,44,46,55,56,66,71", "bonus": ""}
+    GET https://pc28.help/api/kj.json -> {"nbr": "3523890", "date": "2026-12-28", "time": "04:56:30", "number": "3+8+5", "num": "16", "combination": "大双"}
+    local recompute: 3+8+5 = 16  (issue 3523890)
+
+[4] BCLC official endpoints reachability from this network:
+    https://www.bclc.com/services2/keno/nextdraw/ -> HTTP 403 Access Denied (Akamai)
+    https://www.playnow.com/services2/keno/nextdraw/ -> HTTP 403 Access Denied (Akamai)

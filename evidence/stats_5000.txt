@@ -1,0 +1,20 @@
+﻿n = 5000
+pos1 freq=[540, 511, 478, 509, 513, 477, 479, 486, 516, 491] chi2=7.92 (df=9, 5% crit 16.92)
+pos2 freq=[447, 519, 513, 528, 516, 493, 492, 467, 505, 520] chi2=12.01 (df=9, 5% crit 16.92)
+pos3 freq=[552, 478, 489, 482, 563, 463, 484, 501, 496, 492] chi2=18.62 (df=9, 5% crit 16.92)
+all digits freq=[1539, 1508, 1480, 1519, 1592, 1433, 1455, 1454, 1517, 1503] chi2=13.16 (df=9)
+sum chi2 = 23.03 (df=27, 5% crit 40.11)
+sum obs : 9 14 39 47 69 108 144 177 235 267 325 376 366 359 370 357 341 325 254 236 165 138 101 74 65 22 14 3
+sum exp : 5.0 15.0 30.0 50.0 75.0 105.0 140.0 180.0 225.0 275.0 315.0 345.0 365.0 375.0 375.0 365.0 345.0 315.0 275.0 225.0 180.0 140.0 105.0 75.0 50.0 30.0 15.0 5.0
+big 2465 0.4930 z=-0.99
+odd 2503 0.5006 z=0.08
+lag1 autocorr sum = -0.0137 (se ~ 0.0141)
+big/small transitions prev->next (F=small,T=big): {'(False, False)': 1260, '(False, True)': 1275, '(True, True)': 1190, '(True, False)': 1274}
+P(next big | prev big) = 0.4830 ; P(next big | prev small) = 0.5030
+P(next odd | prev odd) = 0.5026 ; P(next odd | prev even) = 0.4988
+follow-last size acc = 0.4901 ; follow-last parity acc = 0.5019
+longest 大 streak = 11
+longest 小 streak = 10
+longest 单 streak = 10
+longest 双 streak = 9
+range 3518890 3523889 2026-12-15 18:07:30 2026-12-28 04:53:00
